@@ -8,3 +8,8 @@ test('renders both custom sorting solutions', () => {
   expect(firstSolutionHeader).toBeInTheDocument();
   expect(secondSolutionHeader).toBeInTheDocument();
 });
+
+test('renders the DevExtreme widget', () => {
+  const { container } = render(<App />);
+  expect(container.querySelector('.dx-widget')).toBeTruthy();
+});
