@@ -1,5 +1,5 @@
-import { Component, ChangeDetectionStrategy } from '@angular/core';
-import { DxDataGridModule } from 'devextreme-angular/ui/data-grid';
+import { Component } from '@angular/core';
+import { DxDataGridModule } from 'devextreme-angular';
 import { Customer, Service } from './app.service';
 
 @Component({
@@ -7,7 +7,6 @@ import { Customer, Service } from './app.service';
     imports: [DxDataGridModule],
     providers: [Service],
     templateUrl: './app.component.html',
-    changeDetection: ChangeDetectionStrategy.Eager,
     styleUrls: ['./app.component.scss'],
 })
 export class AppComponent {
