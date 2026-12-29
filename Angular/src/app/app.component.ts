@@ -1,5 +1,6 @@
 import { Component } from '@angular/core';
 import { DxDataGridModule } from 'devextreme-angular';
+import type { SortOrder } from 'devextreme-angular/common';
 import { Customer, Service } from './app.service';
 
 @Component({
@@ -12,7 +13,7 @@ import { Customer, Service } from './app.service';
 export class AppComponent {
   customers: Customer[];
 
-  stateSortOrder = 'asc';
+  stateSortOrder: SortOrder | undefined = 'asc';
 
   constructor(service: Service) {
     this.customers = service.getCustomers();
